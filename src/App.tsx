@@ -296,7 +296,6 @@ function Shell({
 
   const handleNavigate = (k: SidebarKey) => {
     onNavigate(k);
-    setCollapsed(true);
   };
 
   return (
